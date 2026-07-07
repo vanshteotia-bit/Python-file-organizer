@@ -1,0 +1,5 @@
+# This project only uses Python's standard library (os, shutil, json,
+# pathlib, logging, argparse) so there are no external dependencies.
+# This file is kept here as a convention in case you extend the project
+# later (e.g. adding a GUI with tkinter-extra libs, or watchdog for
+# auto-monitoring a folder).

@@ -1,0 +1,9 @@
+{
+  "Images": [".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".bmp", ".heic"],
+  "Documents": [".pdf", ".doc", ".docx", ".txt", ".xlsx", ".ppt", ".pptx", ".csv"],
+  "Videos": [".mp4", ".mov", ".avi", ".mkv", ".wmv"],
+  "Audio": [".mp3", ".wav", ".aac", ".flac", ".m4a"],
+  "Archives": [".zip", ".rar", ".7z", ".tar", ".gz"],
+  "Code": [".py", ".js", ".html", ".css", ".java", ".cpp", ".c", ".json"],
+  "Installers": [".exe", ".dmg", ".pkg", ".msi"]
+}
